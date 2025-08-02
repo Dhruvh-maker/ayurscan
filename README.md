@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AyurScan
 
 AyurScan is a Flutter-based mobile app designed to assist users in identifying Ayurvedic herbs and medicines using AI-powered image recognition.
@@ -37,3 +38,6 @@ MIT License
 ---
 
 *Happy scanning with AyurScan!*
+=======
+# ayurscan
+>>>>>>> 24811965392b7e7ba0a2d96604710bfcf3fb5268
