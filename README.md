@@ -1,16 +1,39 @@
-# ayurscan
+# AyurScan
 
-A new Flutter project.
+AyurScan is a Flutter-based mobile app designed to assist users in identifying Ayurvedic herbs and medicines using AI-powered image recognition.
+
+## Features
+
+- Scan and recognize Ayurvedic herbs and medicines with the camera
+- View detailed information about scanned items
+- Keep a history of all scans for easy access
+- User-friendly and clean interface built with Flutter
+
+## Technologies Used
+
+- Flutter & Dart
+- Provider for state management
+- AI/ML API integration for image recognition
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone the repository  
+   `git clone https://github.com/YourUsername/ayurscan.git`
 
-A few resources to get you started if this is your first Flutter project:
+2. Install dependencies  
+   `flutter pub get`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+3. Run the app  
+   `flutter run`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Contributions
+
+Contributions are welcome! Feel free to submit a Pull Request.
+
+## License
+
+MIT License
+
+---
+
+*Happy scanning with AyurScan!*
